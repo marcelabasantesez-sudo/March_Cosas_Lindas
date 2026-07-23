@@ -1,0 +1,17 @@
+/* MARCH'S COSAS LINDAS - Responsive Styles */
+@media (max-width: 991px) {
+  .hero-parallax {
+    background-attachment: scroll !important;
+  }
+  
+  .font-logo {
+    font-size: 3rem !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .btn-primary-custom, .btn-golden-custom {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+}

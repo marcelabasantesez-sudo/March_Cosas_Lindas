@@ -1,0 +1,6 @@
+{
+  "name": "MARCH'S COSAS LINDAS",
+  "description": "Tienda de regalos, recuerdos, peluches, flores y detalles especiales para toda ocasión.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

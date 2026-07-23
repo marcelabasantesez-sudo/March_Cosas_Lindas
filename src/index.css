@@ -1,0 +1,325 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --rosa-pastel: #F8BBD0;
+    --rosa-pastel-light: #FDF2F5;
+    --rosa-intenso: #EC407A;
+    --rosa-intenso-hover: #D81B60;
+    --blanco: #FFFFFF;
+    --dorado: #C9A227;
+    --dorado-brillante: #E5C158;
+    --gris-claro: #F8F8F8;
+    --gris-medio: #EAEAEA;
+    --texto-oscuro: #2D272A;
+    --texto-suave: #6C5B64;
+    
+    --font-logo: 'Great Vibes', cursive;
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Poppins', sans-serif;
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--texto-oscuro);
+    background-color: var(--gris-claro);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+  }
+}
+
+.font-logo {
+  font-family: var(--font-logo) !important;
+}
+
+.font-heading {
+  font-family: var(--font-heading) !important;
+}
+
+/* Custom Palette Utility Classes */
+.bg-rosa-pastel {
+  background-color: var(--rosa-pastel) !important;
+}
+
+.bg-rosa-pastel-light {
+  background-color: var(--rosa-pastel-light) !important;
+}
+
+.bg-rosa-intenso {
+  background-color: var(--rosa-intenso) !important;
+}
+
+.bg-dorado {
+  background-color: var(--dorado) !important;
+}
+
+.bg-gris-claro {
+  background-color: var(--gris-claro) !important;
+}
+
+.text-rosa-intenso {
+  color: var(--rosa-intenso) !important;
+}
+
+.text-dorado {
+  color: var(--dorado) !important;
+}
+
+.text-suave {
+  color: var(--texto-suave) !important;
+}
+
+.border-dorado {
+  border-color: var(--dorado) !important;
+}
+
+.border-rosa-pastel {
+  border-color: var(--rosa-pastel) !important;
+}
+
+/* Glassmorphism Navbar */
+.navbar-glass {
+  background: rgba(255, 255, 255, 0.92) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 4px 20px rgba(236, 64, 122, 0.08);
+  transition: all 0.3s ease;
+}
+
+/* Parallax Hero Banner */
+.hero-parallax {
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+@media (max-width: 768px) {
+  .hero-parallax {
+    background-attachment: scroll; /* Mobile smooth scrolling */
+  }
+}
+
+.hero-overlay {
+  background: linear-gradient(135deg, rgba(45, 39, 42, 0.65) 0%, rgba(236, 64, 122, 0.55) 100%);
+}
+
+/* Buttons Styling */
+.btn-primary-custom {
+  background-color: var(--rosa-intenso);
+  color: var(--blanco);
+  border: 2px solid var(--rosa-intenso);
+  border-radius: 50px;
+  padding: 12px 32px;
+  font-weight: 600;
+  transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+  box-shadow: 0 6px 18px rgba(236, 64, 122, 0.25);
+}
+
+.btn-primary-custom:hover {
+  background-color: var(--rosa-intenso-hover);
+  border-color: var(--rosa-intenso-hover);
+  color: var(--blanco);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(236, 64, 122, 0.35);
+}
+
+.btn-golden-custom {
+  background-color: var(--dorado);
+  color: var(--blanco);
+  border: 2px solid var(--dorado);
+  border-radius: 50px;
+  padding: 12px 32px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 18px rgba(201, 162, 39, 0.25);
+}
+
+.btn-golden-custom:hover {
+  background-color: #B28E1F;
+  border-color: #B28E1F;
+  color: var(--blanco);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(201, 162, 39, 0.35);
+}
+
+.btn-outline-custom {
+  background-color: transparent;
+  color: var(--blanco);
+  border: 2px solid var(--blanco);
+  border-radius: 50px;
+  padding: 12px 32px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-custom:hover {
+  background-color: var(--blanco);
+  color: var(--rosa-intenso);
+  transform: translateY(-3px);
+}
+
+/* Card Hover Animations */
+.card-hover {
+  transition: all 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(248, 187, 208, 0.5);
+  background: #ffffff;
+}
+
+.card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 32px rgba(236, 64, 122, 0.12);
+  border-color: var(--rosa-intenso);
+}
+
+.card-img-zoom-container {
+  overflow: hidden;
+  position: relative;
+}
+
+.card-img-zoom-container img {
+  transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.card-hover:hover .card-img-zoom-container img {
+  transform: scale(1.08);
+}
+
+/* Masonry Gallery Styling */
+.masonry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-gap: 24px;
+}
+
+.gallery-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 16px 36px rgba(236, 64, 122, 0.2);
+}
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(236, 64, 122, 0.85) 0%, rgba(0,0,0,0) 70%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+  color: #ffffff;
+}
+
+.gallery-card:hover .gallery-overlay {
+  opacity: 1;
+}
+
+/* Badge styling */
+.badge-category {
+  background: var(--rosa-pastel-light);
+  color: var(--rosa-intenso);
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 30px;
+  font-size: 0.8rem;
+  border: 1px solid var(--rosa-pastel);
+}
+
+.badge-golden {
+  background: rgba(201, 162, 39, 0.12);
+  color: var(--dorado);
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 30px;
+  font-size: 0.8rem;
+  border: 1px solid var(--dorado);
+}
+
+/* Floating WhatsApp Pulse Button */
+.whatsapp-float {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  width: 60px;
+  height: 60px;
+  background-color: #25d366;
+  color: #fff;
+  border-radius: 50px;
+  text-align: center;
+  font-size: 30px;
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  animation: pulse-wa 2s infinite;
+}
+
+.whatsapp-float:hover {
+  color: #fff;
+  transform: scale(1.1);
+  box-shadow: 0 12px 30px rgba(37, 211, 102, 0.6);
+}
+
+@keyframes pulse-wa {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 16px rgba(37, 211, 102, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+/* Section Title Decorative Line */
+.section-title {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 12px;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 70px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--rosa-pastel), var(--rosa-intenso), var(--dorado));
+  border-radius: 4px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--gris-claro);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--rosa-pastel);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--rosa-intenso);
+}

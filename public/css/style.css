@@ -1,0 +1,55 @@
+/* MARCH'S COSAS LINDAS - Main CSS */
+:root {
+  --rosa-pastel: #F8BBD0;
+  --rosa-intenso: #EC407A;
+  --blanco: #FFFFFF;
+  --dorado: #C9A227;
+  --gris-claro: #F8F8F8;
+  --texto-oscuro: #2D272A;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--gris-claro);
+  color: var(--texto-oscuro);
+}
+
+.font-logo {
+  font-family: 'Great Vibes', cursive !important;
+}
+
+.bg-rosa-pastel { background-color: var(--rosa-pastel) !important; }
+.bg-rosa-intenso { background-color: var(--rosa-intenso) !important; }
+.text-rosa-intenso { color: var(--rosa-intenso) !important; }
+.text-dorado { color: var(--dorado) !important; }
+
+.navbar-glass {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 15px rgba(236, 64, 122, 0.1);
+}
+
+.btn-primary-custom {
+  background-color: var(--rosa-intenso);
+  color: #ffffff;
+  border-radius: 50px;
+  padding: 12px 30px;
+  border: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary-custom:hover {
+  background-color: #D81B60;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(236, 64, 122, 0.15) !important;
+}
